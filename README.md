@@ -1,6 +1,8 @@
 <div align="center">
 
-# Windows 11 Optimization Center v4
+# Windows 11 Optimization Center V.41 (4.1)
+
+**English:** [README](README.md) · **Polski:** [README po polsku](README_PL.md)
 
 **English:** A Windows 11 WinUI 3 control center and PowerShell toolkit for USB power management and driver-specific tuning of Intel Wi-Fi 6E AX210 and Realtek RTL8125 2.5GbE network adapters.
 
@@ -14,7 +16,7 @@
 
 <p>
   <a href="https://github.com/vexoline/windows-11-optimization-center/releases/latest">
-    <img alt="Download the WinUI 3 app" src="https://img.shields.io/badge/Download-WinUI%203%20x64-107C10?style=for-the-badge&logo=windows&logoColor=white">
+    <img alt="Download the WinUI 3 V.41 x64 app" src="https://img.shields.io/badge/Download-V.41%20x64-107C10?style=for-the-badge&logo=windows&logoColor=white">
   </a>
   <a href="https://github.com/vexoline/windows-11-optimization-center/releases">
     <img alt="View releases" src="https://img.shields.io/badge/View-Release%20Notes-0078D4?style=for-the-badge&logo=github&logoColor=white">
@@ -61,7 +63,7 @@ The dashboard helps you inspect physical network adapters and choose how to appl
 
 ### Download and run
 
-1. Open [the latest release](https://github.com/vexoline/windows-11-optimization-center/releases/latest) and download `Win11OptimizationCenter-v4-x64.zip`.
+1. Open [the latest release](https://github.com/vexoline/windows-11-optimization-center/releases/latest) and download `Win11OptimizationCenter-v41-x64.zip`.
 2. Extract the complete ZIP to a folder and start `Win11OptimizationCenter.exe` from that folder. Keep the supporting files alongside it.
 3. Select an adapter and profile, then review the profile description.
 4. Choose **Apply** and approve the Windows UAC prompt only if you intend to make the changes.
@@ -121,8 +123,8 @@ The published self-contained build includes its runtime. The smaller non-self-co
 |---|---|
 | [`Win11OptimizationCenter/`](Win11OptimizationCenter/) | WinUI 3 application source, assets, and portable publishing script. |
 | [`WIN11_SET_ADV_DEV_OPT_NET_USB_PWR_V4b.ps1`](WIN11_SET_ADV_DEV_OPT_NET_USB_PWR_V4b.ps1) | Standalone PowerShell optimization script. |
-| [`Win11OptimizationCenter-v4-x64.zip`](https://github.com/vexoline/windows-11-optimization-center/releases/download/winui-en-pl-2026-11-23-v4/Win11OptimizationCenter-v4-x64.zip) | Current self-contained x64 release. Extract the full archive and run `Win11OptimizationCenter.exe`; the executable needs its accompanying runtime and support files. |
-| [`SHA256SUMS.txt`](https://github.com/vexoline/windows-11-optimization-center/releases/download/winui-en-pl-2026-11-23-v4/SHA256SUMS.txt) | SHA-256 checksum for the release ZIP. |
+| [`Win11OptimizationCenter-v41-x64.zip`](https://github.com/vexoline/windows-11-optimization-center/releases/download/winui-en-pl-2026-12-17-v41/Win11OptimizationCenter-v41-x64.zip) | Current V.41 (4.1) self-contained x64 release. Extract the full archive and run `Win11OptimizationCenter.exe`; the executable needs its accompanying runtime and support files. |
+| [`SHA256SUMS.txt`](https://github.com/vexoline/windows-11-optimization-center/releases/download/winui-en-pl-2026-12-17-v41/SHA256SUMS.txt) | SHA-256 checksum for the release ZIP. |
 | [All releases](https://github.com/vexoline/windows-11-optimization-center/releases) | Previous versions and release notes. |
 | [`LICENSE`](LICENSE) | GNU General Public License v3.0. |
 
@@ -140,6 +142,6 @@ The published self-contained build includes its runtime. The smaller non-self-co
 
 **Windows 11 · WinUI 3 · PowerShell · English / Polski**
 
-[![Get the app](https://img.shields.io/badge/Get%20the%20App-Latest%20Release-107C10?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vexoline/windows-11-optimization-center/releases/latest)
+[![Get the app](https://img.shields.io/badge/Get%20the%20App-V.41%20x64-107C10?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vexoline/windows-11-optimization-center/releases/latest)
 
 </div>
